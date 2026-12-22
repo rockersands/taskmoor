@@ -76,7 +76,7 @@ reported, and the coordinator checked that it was pushed.
 | ID | Ticket | State | Where and notes |
 |---|---|---|---|
 | T-040 | People download the Builder from the releases page | To do | Part of the release |
-| T-345 | Put Taskmoor online for the user's team (about 10 people) | You | The user's request of 2026-12-22 (by voice): the best and, if possible, cheap server, on a HostGator domain. The user rents the server and owns the domain; Claude prepares the image and the install. Needs from the user: the server, the domain name, and the go-ahead before it is reachable from the internet |
+| T-345 | Taskmoor for the user's team: a trial on the user's own PC (about 10 people), a server later | To do | The user's request of 2026-12-22 (by voice): when development is finished, set it up on this PC and ship it for the first testing. Claude installs it in Docker with backups; people reach it through a tunnel, so no port of the PC is opened. A lasting address needs a domain whose DNS is on a (free) Cloudflare account; without one, a temporary address works for a first try. The user signs in to Cloudflare and gives the domain; two-factor sign-in on before anyone is invited. A rented server comes after the trial |
 | T-041 | The Builder is the one-file HTML page for 1.0 | Done | Decision recorded; no `.exe` or `.dmg` for now |
 | T-042 | Anyone can host their own copy with complete admin control | Done | Decision recorded; nothing may depend on a central service |
 | T-043 | One update command, signed releases only | Done | `claude/easy-updates` |
