@@ -76,6 +76,7 @@ reported, and the coordinator checked that it was pushed.
 | ID | Ticket | State | Where and notes |
 |---|---|---|---|
 | T-040 | People download the Builder from the releases page | To do | Part of the release |
+| T-345 | Put Taskmoor online for the user's team (about 10 people) | You | The user's request of 2026-12-22 (by voice): the best and, if possible, cheap server, on a HostGator domain. The user rents the server and owns the domain; Claude prepares the image and the install. Needs from the user: the server, the domain name, and the go-ahead before it is reachable from the internet |
 | T-041 | The Builder is the one-file HTML page for 1.0 | Done | Decision recorded; no `.exe` or `.dmg` for now |
 | T-042 | Anyone can host their own copy with complete admin control | Done | Decision recorded; nothing may depend on a central service |
 | T-043 | One update command, signed releases only | Done | `claude/easy-updates` |
@@ -282,6 +283,9 @@ reported, and the coordinator checked that it was pushed.
 | T-162 | Drag and drop with a keyboard path beyond boards | Done | On `main` (ADR-114): the backlog (rank and move between sprints), dashboard widgets and files onto the ticket page, by mouse, touch and keys, with a menu for every move |
 | T-162a | Should board cards and calendar entries use the same touch drag as the backlog and widgets? | Done | Decided by the user on 2026-11-04: yes (decisions.csv) |
 | T-162b | Board cards and calendar entries on the shared pointer drag | Done | On `main` (ADR-114): a finger drags a card or calendar entry by its grip. Not tried on a real phone yet; real touch went through Chromium only |
+| T-342 | Tutorial: delete what you made for the lesson | In progress | The user's request of 2026-12-22 (by voice): at the end of a section, or of the whole tour, everything the person made for it is deleted for them. Today it stays and has to be deleted by hand (ADR-115). Only what the tutorial saw the person make, listed before it goes, with what cannot be deleted explained. Design under way; AGL-025 and ADR-115 change with it |
+| T-343 | Tutorial: a section for every part of the tool | In progress | The user's request of 2026-12-22 (by voice): modular, so a person can study one part or the whole system, interactive, making real things in each. Eight sections exist (tracks and tickets, workflows, boards and sprints, search, dashboards, releases, administration, import); the rest of the product has none. Design under way with T-342 |
+| T-344 | Is the whole tool understandable? A review of every page as a first-time user | To do | The user's request of 2026-12-22 (by voice): analyze the tool thoroughly so that it is understandable. After the gates of waves 32 to 34: every route signed in, at a desk and on a phone, read as someone who never used a work tracker: words, empty pages, what to do next, dead ends. Findings with their fixes, by importance |
 | T-163 | Layout editor page | Done | On `main` (ADR-114, UI-T15): fields dragged or moved by keys into tabs and sections, a live preview per ticket type and operation, the server the judge |
 | T-163a | Open the layout editor to a local-mode track's own administrators? | Done | Decided by the user on 2026-11-04: yes (decisions.csv) |
 | T-163b | The layout editor for a local-mode track's own administrators | Done | On `main` (ADR-114): the server refuses other tracks and shared sets, with tests in `layouts.test.ts` |
